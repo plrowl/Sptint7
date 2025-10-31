@@ -12,7 +12,7 @@ class TestListOrders:
         ({"courierId":"641999"}),
         ({"limit": "10", "nearestStation": '["1","2","3","4"]'})
         
-    ])
+    ]) 
     def test_return_order_list(self, headers):
         allure.dynamic.title(f'Получение списка заказа с параметрами {headers}')
         headers_param = headers
@@ -20,7 +20,6 @@ class TestListOrders:
             urls.return_order_list_url, params=headers_param
         )
         response_body = response.json()
-        #Проверка, что тело ответа содержит заказы
         assert 'orders' in response_body
         
  

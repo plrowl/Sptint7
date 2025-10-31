@@ -8,4 +8,4 @@ pytest
 
 Запуск с Allure-отчетом
 pytest --alluredir=allure-results
-allure serve allure-results
+allure serve allure-results 
